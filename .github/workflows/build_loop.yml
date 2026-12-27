@@ -279,6 +279,9 @@ jobs:
 
           # the final customization listed above CANNOT have a continuation character
           # more customizations can be pasted after this line
+
+          # Use the custom watch icon: the build looks for the wrong override folder name
+          cp -R OverrideAssetsWatchApp.xcassets Loop/WatchApp/DerivedAssetsOverride.xcassets
           
       # Patch Fastlane Match to not print tables
       - name: Patch Match Tables
